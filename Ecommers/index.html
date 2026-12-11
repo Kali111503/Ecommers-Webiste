@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopZone - E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            🛍️ ShopZone
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <div class="nav-right">
+
+            <span id="userName"></span>
+
+            <button id="cartBtn" class="cart-btn" type="button">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
+
+            <button id="logoutBtn" class="logout-btn" type="button">
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Welcome to ShopZone</h1>
+
+            <p>
+                Discover amazing products at the best prices.
+            </p>
+
+            <button id="shopNowBtn" class="shop-btn" type="button">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH AND FILTER -->
+    <section class="filter-section">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search products..."
+                autocomplete="off"
+            >
+
+        </div>
+
+        <div class="category-box">
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="electronics">
+                    Electronics
+                </option>
+
+                <option value="fashion">
+                    Fashion
+                </option>
+
+                <option value="shoes">
+                    Shoes
+                </option>
+
+                <option value="accessories">
+                    Accessories
+                </option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section id="products" class="products-section">
+
+        <div class="section-title">
+
+            <h2>Our Products</h2>
+
+            <p>
+                Choose from our latest collection
+            </p>
+
+        </div>
+
+        <div id="productContainer" class="product-grid">
+
+            <!-- Products are loaded from products.js -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="categories-section">
+
+        <div class="section-title">
+
+            <h2>Shop by Category</h2>
+
+            <p>
+                Explore our popular categories
+            </p>
+
+        </div>
+
+        <div class="category-cards">
+
+            <div class="category-card">
+                <span>📱</span>
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category-card">
+                <span>👕</span>
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category-card">
+                <span>👟</span>
+                <h3>Shoes</h3>
+            </div>
+
+            <div class="category-card">
+                <span>🕶️</span>
+                <h3>Accessories</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CART MODAL -->
+    <div id="cartModal" class="cart-modal">
+
+        <div class="cart-content">
+
+            <div class="cart-header">
+
+                <h2>Your Cart</h2>
+
+                <button
+                    id="closeCartBtn"
+                    class="close-btn"
+                    type="button"
+                >
+                    ✕
+                </button>
+
+            </div>
+
+
+            <div id="cartItems">
+
+                <!-- Cart items appear here -->
+
+            </div>
+
+
+            <div class="cart-footer">
+
+                <h3>
+                    Total:
+                    ₹<span id="cartTotal">0</span>
+                </h3>
+
+                <button
+                    id="checkoutBtn"
+                    class="checkout-btn"
+                    type="button"
+                >
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 ShopZone. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="products.js"></script>
+
+</body>
+
+</html>
