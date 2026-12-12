@@ -66,7 +66,7 @@ Set up your Firebase project and configure the Firebase web application settings
 
 **4. Run the application**
 
-Open `index.html` in your browser or use the VS Code Live Server extension.
+Open `index.html` in your browser or use the VS Code Live Server extension..
 
 ## 🔐 Security
 
