@@ -72,7 +72,7 @@ Open `index.html` in your browser or use the VS Code Live Server extension..
 
 - Firebase Authentication for user authentication.
 - Configure Firebase Security Rules to protect application data.
-- Never expose Firebase service account credentials or private keys in frontend code.
+- Never expose Firebase service account credentials or private keys in frontend code..
 
 ## 🚀 Deployment
 
